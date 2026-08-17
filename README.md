@@ -4,7 +4,7 @@ This repository contains the solution notebook for **Activity 5.01: Clustering S
 
 ## Overview
 
-The notebook uses the [Sales Transactions Dataset Weekly](https://archive.ics.uci.edu/ml/datasets/Sales_Transactions_Dataset_Weekly) (weekly sales of 811 products over one year) to group products with similar sales trends using the K-Means clustering algorithm.
+The notebook uses the [Sales Transactions Dataset Weekly](https://archive.ics.uci.edu/dataset/396/sales+transactions+dataset+weekly) (weekly sales of 811 products over one year) to group products with similar sales trends using the K-Means clustering algorithm.
 
 ## Contents
 
